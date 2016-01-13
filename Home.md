@@ -1,1 +1,1 @@
-Welcome to the symbl wiki!
+https://symbl.io
